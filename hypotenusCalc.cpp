@@ -2,6 +2,7 @@
 #include <cmath>
 
 //self doing, didnt watch the video before coding :D
+//from broCode
 
 int main(){
 
